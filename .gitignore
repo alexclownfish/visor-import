@@ -1,0 +1,8 @@
+.idea/
+
+visorImportVm
+visorImportVm_arm64
+
+# 如果你也会编译本机二进制，可忽略常见输出
+*.exe
+
